@@ -1,0 +1,2 @@
+Git is a version control platform
+to maintain code and documents
